@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Anirudra9985/LeetCode-Question/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Anirudra9985/LeetCode-Question/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Anirudra9985/LeetCode-Question/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Anirudra9985/LeetCode-Question/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Anirudra9985/LeetCode-Question/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Anirudra9985/LeetCode-Question/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Linked List
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/Anirudra9985/LeetCode-Question/tree/master/0173-binary-search-tree-iterator) |
 | [1096-brace-expansion-ii](https://github.com/Anirudra9985/LeetCode-Question/tree/master/1096-brace-expansion-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Anirudra9985/LeetCode-Question/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Anirudra9985/LeetCode-Question/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Math
 |  |
 | ------- |
@@ -427,4 +429,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Anirudra9985/LeetCode-Question/tree/master/1201-ugly-number-iii) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Anirudra9985/LeetCode-Question/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
