@@ -12,7 +12,7 @@ public:
     //         streak =0;
     //     }
     //   }
-    //   return count;
+    //   return count ;
 
       long long  cnt =0;
       long long  st =0;
@@ -27,4 +27,4 @@ public:
       }
       return cnt;
     }
-};
+};    
