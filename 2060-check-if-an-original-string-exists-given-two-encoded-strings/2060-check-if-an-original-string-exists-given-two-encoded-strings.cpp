@@ -16,8 +16,8 @@ public:
                 return d == 0;
             if (failed[i][j][d + 1000])
                 return false;
-            failed[i][j][d + 1000] = true; 
-            
+            failed[i][j][d + 1000] = true;
+
             if (isdigit(s1[i]))
                 return anyNumber(
                     s1, i, [&](int k, int v) { return solve(k, j, d + v); });
@@ -25,13 +25,10 @@ public:
                 return anyNumber(
                     s2, j, [&](int k, int v) { return solve(i, k, d - v); });
             if (d < 0)
-                return s1[i] &&
-                       solve(i + 1, j,
-                             d + 1); 
+                return s1[i] && solve(i + 1, j, d + 1);
             if (d > 0)
                 return s2[j] && solve(i, j + 1, d - 1);
-            return s1[i] == s2[j] &&
-                   solve(i + 1, j + 1, 0); 
+            return s1[i] == s2[j] && solve(i + 1, j + 1, 0);
         };
 
         return solve(0, 0, 0);
